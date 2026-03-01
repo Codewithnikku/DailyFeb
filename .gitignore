@@ -1,0 +1,20 @@
+# Binaries
+*.exe
+*.class
+*.out
+*.o
+*.obj
+
+# IDE specific
+.vscode/
+.idea/
+.project
+.settings/
+.classpath
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
